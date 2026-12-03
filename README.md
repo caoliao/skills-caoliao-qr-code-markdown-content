@@ -24,20 +24,20 @@ URLs may include query parameters.
 ### Via npx skills (Recommended)
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content
 ```
 
 Install for a specific agent:
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -a cursor
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -a claude-code
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -a cursor
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -a claude-code
 ```
 
 Install globally (available across all projects):
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -g
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -g
 ```
 
 ### Via git clone
@@ -45,5 +45,7 @@ npx skills add caoliao/caoliao-qrcode-markdown-content-skills -g
 Navigate to your skills directory:
 
 ```sh
-git clone https://github.com/caoliao/caoliao-qrcode-markdown-content-skills.git
+git clone https://github.com/caoliao/skills-caoliao-qr-code-markdown-content.git
 ```
+
+Without installing a skill, the CaoLiao QR Code scan-side MCP (no login) can also read the public content behind a CaoLiao QR Code link: see [caoliao/mcp](https://github.com/caoliao/mcp).
