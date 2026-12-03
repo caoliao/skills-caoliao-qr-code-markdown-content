@@ -24,20 +24,20 @@ URL 末尾可以带 query 参数。
 ### 通过 npx skills 安装（推荐）
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content
 ```
 
 安装到指定 agent：
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -a cursor
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -a claude-code
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -a cursor
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -a claude-code
 ```
 
 全局安装（跨项目可用）：
 
 ```sh
-npx skills add caoliao/caoliao-qrcode-markdown-content-skills -g
+npx skills add caoliao/skills-caoliao-qr-code-markdown-content -g
 ```
 
 ### 通过 git clone 安装
@@ -45,5 +45,7 @@ npx skills add caoliao/caoliao-qrcode-markdown-content-skills -g
 进入 skills 目录：
 
 ```sh
-git clone https://github.com/caoliao/caoliao-qrcode-markdown-content-skills.git
+git clone https://github.com/caoliao/skills-caoliao-qr-code-markdown-content.git
 ```
+
+不想装 Skill 时，草料扫码端 MCP（不需要登录）也能读取草料二维码链接里的公开内容，见 [caoliao/mcp](https://github.com/caoliao/mcp)。
